@@ -6,7 +6,8 @@ const FACES: { family: string; weight: string; match: RegExp }[] = [
   { family: "MD Nichrome", weight: "100 800", match: /nichrome.*-dark\b/i },
   { family: "MD Nichrome", weight: "801 1000", match: /nichrome.*-bold\b/i },
   { family: "Neue Montreal", weight: "100 450", match: /neue ?montreal-regular\b/i },
-  { family: "Neue Montreal", weight: "451 1000", match: /neue ?montreal-medium\b/i },
+  { family: "Neue Montreal", weight: "451 600", match: /neue ?montreal-medium\b/i },
+  { family: "Neue Montreal", weight: "601 1000", match: /neue ?montreal-bold\b/i },
 ];
 const FORMATS = { woff2: "woff2", woff: "woff", otf: "opentype", ttf: "truetype" };
 const rank = (f: string) => Object.keys(FORMATS).indexOf(f.split(".").pop()!.toLowerCase());

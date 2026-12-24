@@ -4,7 +4,7 @@ import { usePathname, useRouter } from "next/navigation";
 import Lenis from "lenis";
 import { gsap, ScrollTrigger, calm } from "@/lib/motion";
 import { setCartOpen } from "@/lib/cart";
-import { pathFor } from "./Ink";
+import { pathFor, screenScribble } from "./Ink";
 
 /** Smooth scroll plus the page change: a marker scribbles across until the screen is covered. */
 export function Shell() {
@@ -35,6 +35,8 @@ export function Shell() {
       const href = a.pathname + a.search + a.hash;
       router.prefetch(href);
       setCartOpen(false);
+      const { viewBox, d } = screenScribble();
+      line.current!.ownerSVGElement!.setAttribute("viewBox", viewBox); line.current!.setAttribute("d", d);
       gsap.set(wrap.current, { autoAlpha: 1 });
       gsap.fromTo(line.current, { strokeDashoffset: 1, strokeWidth: 0 }, { strokeDashoffset: 0, strokeWidth: 42, duration: 0.8, ease: "power1.inOut", onComplete: () => router.push(href) });
     };
@@ -51,7 +53,7 @@ export function Shell() {
 
   return (
     <div ref={wrap} className="wipe" aria-hidden>
-      <svg viewBox="0 0 75 36" preserveAspectRatio="none">
+      <svg viewBox="0 0 75 36" preserveAspectRatio="xMidYMid slice">
         <path ref={line} pathLength={1} d={pathFor(1)} />
       </svg>
     </div>

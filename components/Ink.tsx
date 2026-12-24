@@ -11,6 +11,13 @@ const scribble = [
 export const pathFor = (n: number) =>
   "M0 21.56" + Array.from({ length: n }, (_, k) => scribble.map((c) => "C" + c.map((v, i) => (i % 2 ? v : v + k * W)).join(" ")).join("")).join("");
 
+/** The same scribble for a whole screen, turned on its side when the screen is upright, so the stroke never has to be squeezed. */
+export function screenScribble() {
+  if (innerWidth >= innerHeight) return { viewBox: `0 0 ${W} ${H}`, d: pathFor(1) };
+  const turned = scribble.map((c) => "C" + c.map((_, i) => c[i ^ 1]).join(" ")).join("");
+  return { viewBox: `0 0 ${H} ${W}`, d: `M21.56 0${turned}` };
+}
+
 /** Put inside a button or link: on hover a marker zigzags across until it is filled. Always the accent colour; see "Buttons" in globals.css. */
 export function Ink() {
   const ref = useRef<SVGSVGElement>(null);

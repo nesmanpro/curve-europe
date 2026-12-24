@@ -100,7 +100,7 @@ body:has(#main > .film) .header[data-state=top] { --ink: #fff; --paper: #000; }
 .statement li:nth-child(1) { left: 78%; top: 20.5%; --tilt: -4deg; }
 .statement li:nth-child(2) { left: 16%; top: 60.5%; --tilt: 5deg; }
 .statement li:nth-child(3) { left: 75%; top: 80.5%; --tilt: -4deg; }
-@media (max-width: 800px) { .statement li:nth-child(1) { left: 74%; top: calc(100% + 1.1rem); } .statement li:nth-child(2) { left: 27%; top: calc(100% + 2.6rem); } .statement li:nth-child(3) { left: 58%; top: calc(100% + 5.2rem); } .statement { height: calc(100svh + 1600px); } }
+@media (max-width: 800px) { .statement li { font-size: .75rem; padding: .4em 1em; } .statement li:nth-child(1) { left: 84%; top: 11.5%; } .statement li:nth-child(2) { left: 15%; top: 53.5%; } .statement li:nth-child(3) { left: 74%; top: 82%; } .statement { height: calc(100svh + 1600px); } }
 @media (prefers-reduced-motion: reduce) { .statement { height: auto; } .statement-stage { position: static; } .statement i { color: var(--ink); opacity: 1; } }
 
 /* Strip of photos and videos */

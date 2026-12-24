@@ -64,4 +64,6 @@ Los archivos van en `public/fonts/` y se detectan por el nombre (`lib/fonts.ts`)
 Si falta uno se usa Jost (títulos) u Onest (texto).
 
 - MD Nichrome, versión de prueba: https://mass-driver.com/trial-fonts. Solo vale en local; para publicar hace falta licencia web.
+- Los tres archivos `PPNeueMontreal-*.woff2` salen de la fuente variable, con el peso fijado (400, 500 y 700): el iPhone
+  no aplicaba el peso de la variable y mostraba el texto finísimo.
 - Neue Montreal es de Pangram Pangram: https://pangrampangram.com. Para publicar hace falta su licencia comercial.

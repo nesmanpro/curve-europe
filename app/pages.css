@@ -86,7 +86,7 @@
 /* Shop */
 .shop-nav { display: flex; gap: .4rem; overflow-x: auto; padding: 1.2rem var(--gut); scrollbar-width: none; }
 .shop-nav a { flex: none; white-space: nowrap; text-decoration: none; font-weight: 500; padding: .6rem 1.1rem; border-radius: 99px; }
-.shop-nav a[aria-current] { background: var(--ink); } .shop-nav a[aria-current]:not(:hover, :focus-visible) { color: var(--paper); }
+.shop-nav a[aria-current] { background: var(--ink); } .shop-nav a[aria-current]:not(:focus-visible) { color: var(--paper); } @media (hover: hover) { .shop-nav a[aria-current]:hover { color: var(--on-accent); } }
 .shelf { padding: clamp(2rem, 4vw, 4rem) var(--gut); }
 .shelf:last-child { padding-bottom: var(--gap); }
 .shelf-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 2rem; margin-bottom: 1.6rem; } .shelf-head a { font-weight: 500; }
