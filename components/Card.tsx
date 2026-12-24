@@ -16,7 +16,7 @@ const closeUp = (p: Photo, at: number) => {
 };
 
 /** Photo, name, one line and an arrow. On hover the marker crosses the photo and leaves the second one behind it. */
-export function Card({ href, title, line, note, photo, second, back, closeAt = 0.5, priority }: { href: string; title: string; line: string; note?: string; photo?: Photo; second?: Photo; back?: string; closeAt?: number; priority?: boolean }) {
+export function Card({ href, title, line, note, photo, second, back, fill, closeAt = 0.5, priority }: { href: string; title: string; line: string; note?: string; photo?: Photo; second?: Photo; back?: string; fill?: boolean; closeAt?: number; priority?: boolean }) {
   const root = useRef<HTMLAnchorElement>(null), tl = useRef<gsap.core.Timeline>(null), [armed, setArmed] = useState(false);
   const id = `m${href.replace(/\W/g, "")}`;
   const swap = second ?? photo, swapSrc = swap && cdnImage(swap.src, second ? 900 : 1400);
@@ -37,12 +37,12 @@ export function Card({ href, title, line, note, photo, second, back, closeAt = 0
     if (calm()) tl.current.progress(1); else tl.current.timeScale(1).play();
   });
   const leave = () => { over.current = false; if (calm()) tl.current?.progress(0).pause(); else tl.current?.timeScale(1.5).reverse(); };
-  // The photo is shown whole; `back` carries its backdrop on to fill the square.
+  // The photo is shown whole and `back` carries its backdrop on to fill the square, or it fills the square itself (`fill`).
   const flat = photo ? photo.width / photo.height : 1, fade = flat > 1.05 ? "y" : flat < 0.95 ? "x" : undefined;
   return (
     <Link ref={root} href={href} className="card" onPointerEnter={(e) => { if (e.pointerType !== "touch") enter(); }} onPointerLeave={leave} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) enter(); }} onBlur={leave}>
-      <div className="card-img" data-fade={fade} style={{ background: back }}>
-        {photo && <Image src={photo.src} alt="" fill priority={priority} sizes="(max-width: 800px) 100vw, 33vw" />}
+      <div className="card-img" data-fade={fill ? undefined : fade} data-fill={fill || undefined} style={{ background: back }}>
+        {photo && <Image src={photo.src} alt="" fill priority={priority} sizes="(max-width: 800px) 100vw, 33vw" style={fill && !second ? { objectPosition: `50% ${(25 + closeAt * 50).toFixed(0)}%` } : undefined} />}
         {swap && <svg className="card-swap" viewBox="0 0 100 100" aria-hidden>
           <mask id={id} maskUnits="userSpaceOnUse" x="-1" y="-1" width="102" height="102"><path d={STROKE} pathLength={1} stroke="#fff" /></mask>
           <path d={STROKE} pathLength={1} />

@@ -93,7 +93,7 @@
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(2.4rem, 4.5vw, 4.5rem) clamp(.8rem, 1.7vw, 2rem); }
 .card { display: block; text-decoration: none; }
 .card-img { --t: 16.7%; --b: 83.3%; position: relative; aspect-ratio: 1; background: var(--stone); overflow: hidden; border-radius: 1rem; isolation: isolate; }
-.card-img > img { object-fit: contain; }
+.card-img > img { object-fit: contain; } .card-img[data-fill] > img { object-fit: cover; }
 .card-img[data-fade=y] > img { mask: linear-gradient(transparent 17%, #000 20.5% 79.5%, transparent 83%); }
 .card-img[data-fade=x] { --t: 0%; --b: 100%; }
 .card-img[data-fade=x] > img { mask: linear-gradient(90deg, transparent 17%, #000 20.5% 79.5%, transparent 83%); }

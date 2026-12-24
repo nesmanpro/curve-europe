@@ -67,3 +67,5 @@ Si falta uno se usa Jost (títulos) u Onest (texto).
 - Los tres archivos `PPNeueMontreal-*.woff2` salen de la fuente variable, con el peso fijado (400, 500 y 700): el iPhone
   no aplicaba el peso de la variable y mostraba el texto finísimo.
 - Neue Montreal es de Pangram Pangram: https://pangrampangram.com. Para publicar hace falta su licencia comercial.
+
+Los productos sin foto en la tienda usan la de `content/stand-ins.json`. En cuanto `content/products.json` traiga una propia, manda esa.

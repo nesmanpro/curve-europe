@@ -1,0 +1,10 @@
+{
+  "shuttle-casa-curve-to-from-airport-center": {
+    "photo": { "src": "https://curvecycling.eu/cdn/shop/files/DSC01722.webp", "width": 1500, "height": 2250 },
+    "backdrop": { "top": "#4d7898", "bottom": "#55504d", "left": ["#1d3f52", "#a06f52", "#8a8f96"], "right": ["#1d3f52", "#a06f52", "#55504d"], "scene": true }
+  },
+  "cardboardbox": {
+    "photo": { "src": "/img/bike-box.svg", "width": 1200, "height": 1200 },
+    "backdrop": { "top": "#ececeb", "bottom": "#ececeb", "left": ["#ececeb"], "right": ["#ececeb"] }
+  }
+}
