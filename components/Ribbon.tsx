@@ -18,8 +18,9 @@ export function Ribbon({ phrases }: { phrases: string[] }) {
       run = gsap.fromTo(tp, { attr: { startOffset: 0 } }, { attr: { startOffset: -w }, duration: w / SPEED, ease: "none", repeat: -1, paused: !seen });
     });
     ScrollTrigger.create({ trigger: root.current, start: "top bottom", end: "bottom top", onToggle: (s) => { seen = s.isActive; if (seen) run?.play(); else run?.pause(); } });
-    gsap.fromTo(q("mask path"), { strokeDashoffset: -1 }, {
-      strokeDashoffset: 0, duration: 1.3, ease: "power2.out",
+    // From 1 to 2, not from -1 to 0: the same drawing, but Safari ignores the minus sign.
+    gsap.fromTo(q("mask path"), { strokeDashoffset: 1 }, {
+      strokeDashoffset: 2, duration: 1.3, ease: "power2.out",
       scrollTrigger: { trigger: root.current, start: "top 75%", once: true },
       onComplete: () => group.removeAttribute("mask"),
     });

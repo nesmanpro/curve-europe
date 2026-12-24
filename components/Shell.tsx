@@ -48,7 +48,8 @@ export function Shell() {
     if (!leaving.current) return;
     leaving.current = false;
     if (!location.hash) { lenis.current?.scrollTo(0, { immediate: true, force: true }); window.scrollTo(0, 0); }
-    gsap.to(line.current, { strokeDashoffset: -1, strokeWidth: 0, duration: 0.8, delay: 0.08, ease: "power1.inOut", onComplete: () => { gsap.set(wrap.current, { autoAlpha: 0 }); ScrollTrigger.refresh(); } });
+    // From 3 to 2 is the same as from 0 to -1 (the dash repeats every 3), but Safari ignores the minus sign.
+    gsap.fromTo(line.current, { strokeDashoffset: 3, strokeWidth: 42 }, { strokeDashoffset: 2, strokeWidth: 0, duration: 0.8, delay: 0.08, ease: "power1.inOut", onComplete: () => { gsap.set(wrap.current, { autoAlpha: 0 }); ScrollTrigger.refresh(); } });
   }, [pathname]);
 
   return (

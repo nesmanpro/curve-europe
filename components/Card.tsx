@@ -9,17 +9,24 @@ import { Arrow } from "./Arrow";
 
 const STROKE = "M-8 22C22 -8 66 -12 108 6C66 18 22 38 -4 58C34 46 74 42 110 46C72 62 32 82 4 102C44 88 80 84 112 88";
 
+/** With a single photo, the marker uncovers a close-up of it, centred `at` this far down. In the units of the 100 x 100 swap. */
+const closeUp = (p: Photo, at: number) => {
+  const k = 150 / Math.min(p.width, p.height), width = p.width * k, height = p.height * k;
+  return { x: 50 - width / 2, y: 50 - height * at, width, height };
+};
+
 /** Photo, name, one line and an arrow. On hover the marker crosses the photo and leaves the second one behind it. */
-export function Card({ href, title, line, note, photo, second, back, priority }: { href: string; title: string; line: string; note?: string; photo?: Photo; second?: Photo; back?: string; priority?: boolean }) {
+export function Card({ href, title, line, note, photo, second, back, closeAt = 0.5, priority }: { href: string; title: string; line: string; note?: string; photo?: Photo; second?: Photo; back?: string; closeAt?: number; priority?: boolean }) {
   const root = useRef<HTMLAnchorElement>(null), tl = useRef<gsap.core.Timeline>(null), [armed, setArmed] = useState(false);
   const id = `m${href.replace(/\W/g, "")}`;
+  const swap = second ?? photo, swapSrc = swap && cdnImage(swap.src, second ? 900 : 1400);
   const { contextSafe } = useGSAP({ scope: root });
   const over = useRef(false);
   const enter = contextSafe(async () => {
     over.current = true;
-    if (!second) return;
+    if (!swapSrc) return;
     setArmed(true); // the second photo is only fetched once someone asks for it
-    const img = new window.Image(); img.src = cdnImage(second.src, 900);
+    const img = new window.Image(); img.src = swapSrc;
     await img.decode().catch(() => {});
     if (!over.current || !root.current) return;
     if (!tl.current) {
@@ -36,10 +43,10 @@ export function Card({ href, title, line, note, photo, second, back, priority }:
     <Link ref={root} href={href} className="card" onPointerEnter={(e) => { if (e.pointerType !== "touch") enter(); }} onPointerLeave={leave} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) enter(); }} onBlur={leave}>
       <div className="card-img" data-fade={fade} style={{ background: back }}>
         {photo && <Image src={photo.src} alt="" fill priority={priority} sizes="(max-width: 800px) 100vw, 33vw" />}
-        {second && <svg className="card-swap" viewBox="0 0 100 100" aria-hidden>
+        {swap && <svg className="card-swap" viewBox="0 0 100 100" aria-hidden>
           <mask id={id} maskUnits="userSpaceOnUse" x="-1" y="-1" width="102" height="102"><path d={STROKE} pathLength={1} stroke="#fff" /></mask>
           <path d={STROKE} pathLength={1} />
-          {armed && <image href={cdnImage(second.src, 900)} x="-1" y="-1" width="102" height="102" preserveAspectRatio="xMidYMid slice" mask={`url(#${id})`} />}
+          {armed && <image href={swapSrc} {...(second ? { x: -1, y: -1, width: 102, height: 102 } : closeUp(swap, closeAt))} preserveAspectRatio="xMidYMid slice" mask={`url(#${id})`} />}
         </svg>}
       </div>
       <div className="card-foot">

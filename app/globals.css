@@ -271,4 +271,6 @@ body:has(#main > .film) .header[data-state=top] { --ink: #fff; --paper: #000; }
 .line, .weekly, .footer, .block.routes { position: relative; isolation: isolate; }
 .line::before, .weekly::before, .footer::before, .block.routes::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit; background: var(--ink); opacity: var(--contours, .13); mask: url(/terrain/contours.svg) center / cover no-repeat; }
 .weekly { --contours: .24; }
+/* Fitted to a phone the map shrinks until its lines are a quarter of a pixel wide, so there it stays bigger and gets cropped. */
+@media (max-width: 800px) { .footer { --contours: .2; } .weekly::before, .footer::before, .block.routes::before { mask-size: 1100px auto; } }
 .line::before { mask: url(/terrain/contours.svg) center / cover no-repeat, linear-gradient(transparent, #000 32rem); mask-composite: intersect; } /* the map fades in from the white above */
