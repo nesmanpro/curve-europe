@@ -1,0 +1,19 @@
+/* Every colour on the site, 3D map included, comes from here.
+   main: large areas. soft: second surface. accent: the line and highlights. dark: black surfaces. */
+:root {
+  --page: #fff; --text-ink: #000; --stone: #ededec; --dark: #000;
+  --main: #000; --on-main: #fff; --soft: #ededec; --on-soft: #000;
+  --accent: #ffd42e; --on-accent: #000; --deep: #000;
+  --sky: #000; --land: #1c1d1d; --shade: #0d0e0e; --contour: #a3a39c; --water: #3a4347; --bed: #fff; --route: #ffd42e; --on-map: #fff;
+}
+
+/* A surface re-points ink and paper, so buttons and lines inside follow it. */
+:root { --ink: var(--text-ink); --paper: var(--page); }
+.head-main, .weekly, .included, .packs { --ink: var(--on-main); --paper: var(--main); background: var(--main); color: var(--ink); }
+.head-soft, .block.routes, .viewer { --ink: var(--on-soft); --paper: var(--soft); background: var(--soft); color: var(--ink); }
+.hero-stage, .viewer-map { --ink: var(--on-map); --paper: var(--sky); background: var(--sky); color: var(--ink); }
+.header { color: var(--ink); }
+body:has(#main > .route-first) .header[data-state=top] { --ink: var(--on-map); --paper: var(--sky); }
+body:has(#main > .head-main) .header[data-state=top], .header[data-state=menu] { --ink: var(--on-main); --paper: var(--main); }
+body:has(#main > .head-soft) .header[data-state=top] { --ink: var(--on-soft); --paper: var(--soft); }
+.footer { --ink: var(--on-accent); --paper: var(--accent); background: var(--paper); color: var(--ink); }

@@ -1,0 +1,945 @@
+{
+ "belgie-v3": [
+  {
+   "title": "Frameset",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Frame",
+       "Titanium Curve Belgie DISC (1630 g for Size 56 cm)"
+      ],
+      [
+       "Fork",
+       "Curve Race 370 - Full Carbon, Black (Max Clearance 33 mm)"
+      ],
+      [
+       "Headset",
+       "Curve Integrated 42/52 mm semi-internal"
+      ],
+      [
+       "Seat Clamp",
+       "Curve Alloy 31.8 mm"
+      ],
+      [
+       "Other",
+       "Curve Cocky Headbadge, 12 mm Front & Rear Axles, spare rear derailleur hanger"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Groupset",
+   "sets": [
+    {
+     "name": "SRAM Red AXS eTap 12 sp",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Red AXS 2x12 sp - LHR / RHF"
+      ],
+      [
+       "Brakes",
+       "Red AXS Flat Mount Disc // CLX R CL Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Red Power Meter DUB - 48/35t | 48-50 cm: 165 mm | 52-55 cm: 170 mm | 56-61 cm: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "Curve T47 DUB Ext."
+      ],
+      [
+       "Derailleur F & R",
+       "Red AXS 2x12 sp (RD Max 33t)"
+      ],
+      [
+       "Cassette",
+       "XG 1290 10-33t 12 sp"
+      ],
+      [
+       "Chain",
+       "Red 12 sp"
+      ]
+     ]
+    },
+    {
+     "name": "SRAM Force AXS eTap 12 sp",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Force AXS 2x12 sp - LHR / RHF"
+      ],
+      [
+       "Brakes",
+       "Force AXS Flat Mount Disc // CLX R CL Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Force DUB - 48/35t | 48-50 cm: 165 mm | 52-55 cm: 170 mm | 56-61 cm: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "Curve T47 DUB Ext."
+      ],
+      [
+       "Derailleur F & R",
+       "Force AXS 2x12 sp (RD Max 36t)"
+      ],
+      [
+       "Cassette",
+       "XG 1270 10-36t 12 sp"
+      ],
+      [
+       "Chain",
+       "Force 12 sp"
+      ]
+     ]
+    },
+    {
+     "name": "SRAM Rival AXS 12 sp",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Rival AXS 2x12 sp - LHR / RHF"
+      ],
+      [
+       "Brakes",
+       "Rival Flat Mount Disc // CL Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Rival D1 DUB - 48/35t | 48-50 cm: 165 mm | 52-55 cm: 170 mm | 56-61 cm: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "Curve T47 DUB Ext."
+      ],
+      [
+       "Derailleur F & R",
+       "Rival AXS D1 12 sp (RD Max 36t)"
+      ],
+      [
+       "Cassette",
+       "XG 1250 D1 10-36t 12 sp"
+      ],
+      [
+       "Chain",
+       "Rival 12 sp"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wheelset",
+   "sets": [
+    {
+     "name": "Curve G4T 35 mm or 45 mm - 700C",
+     "rows": [
+      [
+       "Rim",
+       "21 mm internal, 28 mm external, 35 / 45 mm deep"
+      ],
+      [
+       "Hub",
+       "DT Swiss 350 24H Centre Lock"
+      ],
+      [
+       "Spokes & Nipples",
+       "Sapim CX Ray & Brass"
+      ],
+      [
+       "Axle spacing",
+       "12 x 100 mm front, 12x 142 mm rear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finishing Kit",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Bars",
+       "Zipp SC SL Beyond Black"
+      ],
+      [
+       "Stem",
+       "Zipp SC SL | SC with Rival builds"
+      ],
+      [
+       "Seatpost",
+       "Zipp SC SL 0° 27.2 mm | SC with Rival"
+      ],
+      [
+       "Saddle",
+       "Fi'zi:k Vento Argo"
+      ],
+      [
+       "Tyres",
+       "Rubino Pro TLR 700 x 30c"
+      ],
+      [
+       "Bar Tape",
+       "Curve black anti-shock"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "big-kev-v2": [
+  {
+   "title": "Frameset",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Frame",
+       "Titanium Curve Big Kev V2"
+      ],
+      [
+       "Fork",
+       "Curve Ride 415 VGM"
+      ],
+      [
+       "Headset",
+       "Curve Integrated 42/52 mm semi-internal"
+      ],
+      [
+       "Seat Clamp",
+       "Curve Alloy 31.8 mm"
+      ],
+      [
+       "Other",
+       "Curve Cocky Headbadge, 12 mm Front & Rear Axles"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Groupset",
+   "sets": [
+    {
+     "name": "SRAM Force E1 / X0 AXS 1 x 12 sp",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Force E1 AXS"
+      ],
+      [
+       "Brakes",
+       "Force AXS Flat Mount Disc // CLX R CL Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Force E1 XPLR DUB WIDE - 38t | XXS-SM: 165 mm | MD-LG: 170 mm | XL-XXL: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "Curve T47 DUB int. 85.5"
+      ],
+      [
+       "Rear Derailleur",
+       "X0 Eagle AXS T-Type"
+      ],
+      [
+       "Cassette",
+       "XG 1275 EAGLE 10-52t"
+      ],
+      [
+       "Chain",
+       "GX T-Type"
+      ]
+     ]
+    },
+    {
+     "name": "SRAM Rival E1 / GX AXS 1 x 12 sp",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Rival E1 AXS"
+      ],
+      [
+       "Brakes",
+       "Rival Flat Mount Disc // CL Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Rival E1 DUB WIDE- 38t | XXS-SM: 165 mm | MD-LG: 170 mm | XL–XXL: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "Curve T47 DUB int. 85.5"
+      ],
+      [
+       "Rear Derailleur",
+       "GX Eagle AXS T-Type"
+      ],
+      [
+       "Cassette",
+       "XG 1275 EAGLE T-Type 10-52t 12 sp"
+      ],
+      [
+       "Chain",
+       "GX T-Type 12 sp"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wheelset",
+   "sets": [
+    {
+     "name": "Dirt Hoops - 29\"",
+     "rows": [
+      [
+       "Rim",
+       "30 mm internal, 40 mm external, 28 mm deep"
+      ],
+      [
+       "Hub",
+       "DT Swiss 350 28H Centre Lock"
+      ],
+      [
+       "Spokes & Nipples",
+       "Sapim CX Ray & Brass"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finishing Kit",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Bars",
+       "Curve Walmer Bars\nXXS: 43cm | XS-LG: 46cm | XL–XXL: 50cm"
+      ],
+      [
+       "Stem",
+       "Zipp Service Course\nXXS–SM: 70 mm | MD–LG: 80 mm | XL-XXL: 90 mm"
+      ],
+      [
+       "Seatpost",
+       "Zipp SC 0 Setback 27.2 mm"
+      ],
+      [
+       "Saddle",
+       "Prologo Dimension 143"
+      ],
+      [
+       "Tyres",
+       "Vittoria Mezcal III 29 x 2.1\""
+      ],
+      [
+       "Bar Tape",
+       "Curve black anti-shock"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carbon-walmer-race-bar": [
+  {
+   "title": "Product Info",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Size",
+       "40cm"
+      ],
+      [
+       "Weight",
+       "225g"
+      ],
+      [
+       "Torque Ratings",
+       "Stem: Max. 6Nm Accessories: Max. 5Nm Controls: 6-8Nm"
+      ],
+      [
+       "Di2 Compatibility",
+       "Yes - Di2 Bar End Junction ready"
+      ],
+      [
+       "Intended Use & Warranty",
+       "Condition 3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What's in the box?",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "",
+       "Walmer Bar\nExtra Long Bar Tape - this tape is anti slip and 3.2mm thick\n2x Blip Recess Cover"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "gmx-v2-titanium": [
+  {
+   "title": "Frameset",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Frame",
+       "Titanium Curve GMX+ V2"
+      ],
+      [
+       "Fork",
+       "Curve Seek 430FM"
+      ],
+      [
+       "Headset",
+       "Curve 44/56"
+      ],
+      [
+       "Seat Clamp",
+       "Curve Alloy 34.9 mm"
+      ],
+      [
+       "Other",
+       "Curve Lizard Headbadge, 15x110mm Front & Rear 12x148mm Axles"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Groupset",
+   "sets": [
+    {
+     "name": "SRAM Rival E1 / GX AXS 1 x 12 sp",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Rival E1 AXS"
+      ],
+      [
+       "Brakes",
+       "Rival Flat Mount Disc // CL Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "GX Transmission - 32t | XXS-SM: 165 mm | MD-LG: 170 mm | XL–XXL: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "Curve T47 DUB int. 85.5"
+      ],
+      [
+       "Rear Derailleur",
+       "GX Eagle AXS T-Type"
+      ],
+      [
+       "Cassette",
+       "XG 1275 EAGLE T-Type 10-52t 12 sp"
+      ],
+      [
+       "Chain",
+       "GX T-Type 12 sp"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wheelset",
+   "sets": [
+    {
+     "name": "Dirt Hoops Carbon - 29” SM-XL / 27.5” XS",
+     "rows": [
+      [
+       "Rim",
+       "30 internal x 40 external x 28 deep"
+      ],
+      [
+       "Front Hub",
+       "SP Dynamo PL-8X 15 x 110 (6-Bolt) 28H"
+      ],
+      [
+       "Rear Hub",
+       "DT Swiss 350 28H"
+      ],
+      [
+       "Spokes & Nipples",
+       "Sapim Race & Brass Secure Lock"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finishing Kit",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Bars",
+       "Curve Walmer Bars\nXXS-XS: 46 | SM: 50 | MD-XM: 55 | LG–XXL: 60"
+      ],
+      [
+       "Stem",
+       "SRAM Atmos 60mm"
+      ],
+      [
+       "Seatpost",
+       "Zipp SC 0 Setback 27.2 mm"
+      ],
+      [
+       "Saddle",
+       "Prologo Dimension 143"
+      ],
+      [
+       "Tyres",
+       "Mezcal III 29x2.6 / Mezcal III 27.5x2.6"
+      ],
+      [
+       "Bar Tape",
+       "Curve black anti-shock"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "gxr4-aka-kevin": [
+  {
+   "title": "Frameset",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Frame",
+       "Titanium Curve GXR4. At the core of each frame is a 3Al - 2.5V Grade 9 aerospace grade titanium tubeset. This grade is optimal for bicycle frames and chosen for its fine balance of stiffness, compliance and durability."
+      ],
+      [
+       "Fork",
+       "Curve Ride 415 VGM carbon fork"
+      ],
+      [
+       "Headset",
+       "Curve Integrated 42/52 mm semi-internal"
+      ],
+      [
+       "Seat Clamp",
+       "Curve Alloy 31.8 mm"
+      ],
+      [
+       "Other",
+       "Curve Cocky Headbadge, 12 mm Front & Rear Axles, spare SRAM UDH derailleur hanger"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Groupset",
+   "sets": [
+    {
+     "name": "SRAM Force E1 X0 T-Type",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Force E1 AXS 12 sp - LHR / RHF"
+      ],
+      [
+       "Brakes",
+       "Force Flat Mount Disc // Centrelock Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Force E1 WIDE DUB - 38t | XXS-SM: 165 mm | MD: 170 mm | LG-XXL: 175mm"
+      ],
+      [
+       "Bottom Bracket",
+       "T47 DUB internal 85.5 mm"
+      ],
+      [
+       "Rear Derailleur",
+       "X0 T-Type 12 sp"
+      ],
+      [
+       "Cassette",
+       "XS 1275 T-Type 10-52t"
+      ],
+      [
+       "Chain",
+       "GX T-Type 12 sp"
+      ]
+     ]
+    },
+    {
+     "name": "SRAM Rival E1 GX T-Type",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Rival E1 AXS 1x12 sp - LHR / RHF"
+      ],
+      [
+       "Brakes",
+       "Rival Flat Mount Disc // Centrelock Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Rival E1 WIDE DUB - 38t | XXS-SM: 165 mm | M: 170 mm | LG–XXL: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "T47 DUB internal 85.5 mm"
+      ],
+      [
+       "Rear Derailleur",
+       "GX T-Type 12 sp"
+      ],
+      [
+       "Cassette",
+       "XS 1275 T-Type 10-52t"
+      ],
+      [
+       "Chain",
+       "GX T-Type 12 sp"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wheelset",
+   "sets": [
+    {
+     "name": "G4T 45 - 700C",
+     "rows": [
+      [
+       "Rim",
+       "21 mm internal, 28 mm external, 45 mm deep"
+      ],
+      [
+       "Hub",
+       "DT Swiss 350 24H Centrelock"
+      ],
+      [
+       "Spokes & Nipples",
+       "Sapim CX Ray spokes and brass nipples"
+      ]
+     ]
+    },
+    {
+     "name": "Dirt Hoops - 29\"",
+     "rows": [
+      [
+       "Rim",
+       "30 mm internal, 35 mm external, 27 mm deep"
+      ],
+      [
+       "Hub",
+       "DT Swiss 350 28H Centrelock"
+      ],
+      [
+       "Spokes & Nipples",
+       "Sapim CX Ray spokes and brass nipples"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finishing Kit",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Bars",
+       "Curve Walmer Bar\nXXS: 43 | XS-LG: 46 | XL–XXL: 50"
+      ],
+      [
+       "Stem",
+       "Zipp Service Course\nXXS–S: 70 mm | M–L: 80 mm | XL-XXL: 90 mm"
+      ],
+      [
+       "Seatpost",
+       "Zipp SC 0 Setback 27.2 mm"
+      ],
+      [
+       "Saddle",
+       "Prologo Dimension 143"
+      ],
+      [
+       "Tyres",
+       "Vittoria Terrano Mixed T50 - 700c x 50 mm"
+      ],
+      [
+       "Bar Tape",
+       "Curve black anti-shock"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "kevin-of-steel-4-frameset": [
+  {
+   "title": "What's Included?",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Frame",
+       "Curve Kevin of Steel 4"
+      ],
+      [
+       "Fork",
+       "Curve Ride 415 VGM"
+      ],
+      [
+       "Headset",
+       "Curve 44/44mm"
+      ],
+      [
+       "Seat Clamp",
+       "Curve Alloy 29.8 mm"
+      ],
+      [
+       "Other",
+       "Curve Cocky Headbadge, 12 mm Front & Rear Axles, spare rear derailleur hanger (UDH)"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ultra-titanium-bike": [
+  {
+   "title": "Frameset",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Frame",
+       "Titanium Curve Belgie ULTRA+"
+      ],
+      [
+       "Fork",
+       "Curve Race 380"
+      ],
+      [
+       "Headset",
+       "Curve Integrated 42/52 mm semi-internal"
+      ],
+      [
+       "Seat Clamp",
+       "Curve Alloy 31.8 mm"
+      ],
+      [
+       "Other",
+       "Curve Cocky Headbadge, 12 mm Front & Rear Axles, spare rear derailleur hanger"
+      ],
+      [
+       "Tyre Clearance",
+       "40c with fenders, depending on the tyre-rim combination, it may clear up to a 45c."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Groupset",
+   "sets": [
+    {
+     "name": "SRAM Red E1",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Red AXS E1"
+      ],
+      [
+       "Brakes",
+       "Red AXS E1 Flat Mount Disc // Paceline X CL Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Red E1 DUB - 46/33t | 46-52 cm: 165 mm | 54-56 cm: 170 mm | 58-64 cm: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "Curve T47 DUB 85.5 mm"
+      ],
+      [
+       "Derailleur F & R",
+       "Red E1 AXS 2x12 sp (RD Max 36t)"
+      ],
+      [
+       "Cassette",
+       "XG 1290 10-36t 12 sp"
+      ],
+      [
+       "Chain",
+       "Red E1 12 sp"
+      ]
+     ]
+    },
+    {
+     "name": "SRAM Force E1 AXS 12 sp",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Force AXS E1"
+      ],
+      [
+       "Brakes",
+       "Force AXS E1 Flat Mount Disc // Paceline CL Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Force E1 DUB - 46/33t | 46-52 cm: 165 mm | 54-56 cm: 170 mm | 58-64 cm: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "Curve T47 DUB 85.5 mm"
+      ],
+      [
+       "Derailleur F & R",
+       "Force E1 AXS 2x12 sp (RD Max 36t)"
+      ],
+      [
+       "Cassette",
+       "XG 1270 10-36t 12 sp"
+      ],
+      [
+       "Chain",
+       "Force E1 12 sp"
+      ]
+     ]
+    },
+    {
+     "name": "SRAM Rival E1 AXS 12 sp",
+     "rows": [
+      [
+       "Shifter/Levers",
+       "Rival AXS E1"
+      ],
+      [
+       "Brakes",
+       "Rival AXS E1 Flat Mount Disc // Paceline CL Rotors 160 mm"
+      ],
+      [
+       "Crank",
+       "Rival E1 DUB - 46/33t | 46-52 cm: 165 mm | 54-56 cm: 170 mm | 58-64 cm: 175 mm"
+      ],
+      [
+       "Bottom Bracket",
+       "Curve T47 DUB 85.5 mm"
+      ],
+      [
+       "Derailleur F & R",
+       "Rival E1 AXS 2x12 sp (RD Max 36t)"
+      ],
+      [
+       "Cassette",
+       "XG 1250 10-36t 12 sp"
+      ],
+      [
+       "Chain",
+       "Rival E1 12 sp"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wheelset",
+   "sets": [
+    {
+     "name": "Curve G4T 45 mm - 700C",
+     "rows": [
+      [
+       "Rim",
+       "21 mm internal, 28 mm external, 35 / 45 mm deep"
+      ],
+      [
+       "Hub",
+       "DT Swiss 350 24H Centre Lock"
+      ],
+      [
+       "Spokes & Nipples",
+       "Sapim CX Ray & Brass"
+      ],
+      [
+       "Axle Spacing",
+       "12 x 100 mm front, 12 x 142 mm rear"
+      ],
+      [
+       "Dynamo Hub",
+       "Optional extra"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finishing Kit",
+   "sets": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Bars",
+       "Curve Alloy Walmer Bar"
+      ],
+      [
+       "Stem",
+       "Zipp SC SL | SC with Rival builds"
+      ],
+      [
+       "Seatpost",
+       "Zipp SC SL 0° | SC with Rival"
+      ],
+      [
+       "Saddle",
+       "Prologo Dimension"
+      ],
+      [
+       "Tyres",
+       "Pirelli P Zero Race TLR 700x40c"
+      ],
+      [
+       "Bar Tape",
+       "Curve black anti-shock"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
