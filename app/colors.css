@@ -4,6 +4,8 @@
   --page: #fff; --text-ink: #000; --stone: #ededec; --dark: #000;
   --main: #000; --on-main: #fff; --soft: #ededec; --on-soft: #000;
   --accent: #ffd42e; --on-accent: #000; --deep: #000;
+  /* The text that lights up on the home page, from its pale yellow to black. */
+  --lit-1: #dba400; --lit-2: #ffc400; --lit-3: #ff7a00; --lit-4: #7a2e00;
   --sky: #000; --land: #1c1d1d; --shade: #0d0e0e; --contour: #a3a39c; --water: #3a4347; --bed: #fff; --route: #ffd42e; --on-map: #fff;
 }
 

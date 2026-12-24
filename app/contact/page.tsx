@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { PhotoHead } from "@/components/PhotoHead";
 import { Wide } from "@/components/Wide";
 export const metadata: Metadata = { title: "Contact", alternates: { canonical: "/contact" } };
 export default function Contact() {
   return (
     <>
-      <div className="head head-soft"><Wide as="h1" lines={["Get in touch", "with us"]} max={11} /></div>
+      <PhotoHead photo="DSC01370.jpg" at="50% 60%" short><Wide as="h1" lines={["Get in touch", "with us"]} max={11} /></PhotoHead>
       <section className="block contact">
         <a href="mailto:malaga@curvecycling.com"><span>Email</span>malaga@curvecycling.com</a>
         <a href="tel:+34952358501"><span>Malaga HQ landline</span>+34 952 358 501</a>

@@ -33,6 +33,12 @@ con las variantes elegidas (`lib/cart.ts`). Las imágenes se sirven desde el CDN
 Si cambias `products.json`, ejecuta `npm run backdrops`: calcula los colores de fondo que prolongan la foto
 de cada producto en las tarjetas y en la portada de su ficha.
 
+`npm run cards` crea copias ligeras (WebP) de las fotos editadas de `fotos-bicis-home/` (solo en local) para las tarjetas.
+El nombre indica el producto: `N-<handle>-1-principal.png` y, si la hay, `N-<handle>-2-hover.png`.
+
+`npm run specs` lee de la web original las especificaciones de las bicis (cuadro, grupos, ruedas, acabado) y las
+guarda en `content/specs.json`; no vienen en el catálogo de la tienda.
+
 Las URLs `/products/*` y `/collections/*` son las mismas que ahora; las `/pages/*` redirigen.
 Si este sitio pasa a ocupar curvecycling.eu, Shopify necesita otro dominio (por ejemplo
 shop.curvecycling.eu): cambia entonces todas las referencias a `https://curvecycling.eu`.

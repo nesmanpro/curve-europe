@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HolidayNotice } from "@/components/HolidayNotice";
+import { PhotoHead } from "@/components/PhotoHead";
 import { ProductCard } from "@/components/ProductCard";
 import { ShopNav } from "@/components/ShopNav";
 import { Wide } from "@/components/Wide";
@@ -12,7 +13,7 @@ export const metadata: Metadata = { title: "Shop", description: "Titanium and st
 export default function Shop() {
   return (
     <>
-      <div className="head head-main"><Wide as="h1" lines={["The future", "is wide"]} max={13} room={88} /><HolidayNotice /></div>
+      <PhotoHead photo="Untitled-4.jpg" at="50% 60%"><Wide as="h1" lines={["The future", "is wide"]} max={13} room={88} /><HolidayNotice /></PhotoHead>
       <ShopNav />
       {collections.map((c, i) => {
         const list = products.filter((p) => p.collections.includes(c.handle)).slice(0, 3);

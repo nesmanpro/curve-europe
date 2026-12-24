@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PhotoHead } from "@/components/PhotoHead";
 import { Wide } from "@/components/Wide";
 export const metadata: Metadata = { title: "FAQs", alternates: { canonical: "/faqs" } };
 const faqs: [string, (string | string[])[]][] = [
@@ -11,7 +12,7 @@ const faqs: [string, (string | string[])[]][] = [
 export default function Faqs() {
   return (
     <>
-      <div className="head head-main"><Wide as="h1" lines={["FAQs"]} max={13} room={50} /></div>
+      <PhotoHead photo="Copy_of_007-0764.jpg" short><Wide as="h1" lines={["FAQs"]} max={13} room={50} /></PhotoHead>
       <section className="block faqs">{faqs.map(([q, a]) => <details key={q}><summary>{q}</summary>{a.map((x, i) => Array.isArray(x) ? <ul key={i}>{x.map((y) => <li key={y}>{y}</li>)}</ul> : <p key={i}>{x}</p>)}</details>)}</section>
     </>
   );

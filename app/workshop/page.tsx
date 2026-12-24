@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { PhotoHead } from "@/components/PhotoHead";
 import { Wide } from "@/components/Wide";
 import { Ink } from "@/components/Ink";
 import { Title } from "@/components/Title";
@@ -21,7 +22,7 @@ const extras: [string, [string, string][]][] = [
 export default function Workshop() {
   return (
     <>
-      <div className="head head-main"><Wide as="h1" lines={["Smooth, silent and", "trouble free"]} max={10} /><p>Whether it&rsquo;s your Sunday road racer, gravel grinder or MTB trail bike, our workshop is now open to all bikes, regardless of the brand, for servicing and repairs.</p></div>
+      <PhotoHead photo="DSC05749.jpg"><Wide as="h1" lines={["Smooth, silent and", "trouble free"]} max={10} /><p>Whether it&rsquo;s your Sunday road racer, gravel grinder or MTB trail bike, our workshop is now open to all bikes, regardless of the brand, for servicing and repairs.</p></PhotoHead>
       <section className="split">
         <Image src="https://curvecycling.eu/cdn/shop/files/TCR_x_CURVE_Malaga_Training_Camp-5.jpg" alt="A Curve mechanic working on a wheel" width={1500} height={1000} sizes="(max-width: 900px) 100vw, 55vw" />
         <div>

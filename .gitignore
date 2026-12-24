@@ -6,3 +6,6 @@ node_modules
 *.tsbuildinfo
 next-env.d.ts
 .env*.local
+
+# Fotos de trabajo, solo en local
+/fotos-bicis-home/

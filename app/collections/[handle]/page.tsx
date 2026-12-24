@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { PhotoHead } from "@/components/PhotoHead";
 import { ProductCard } from "@/components/ProductCard";
 import { ShopNav } from "@/components/ShopNav";
 import { Wide } from "@/components/Wide";
@@ -18,7 +19,7 @@ export default async function Collection({ params }: Props) {
   const list = products.filter((p) => p.collections.includes(handle));
   return (
     <>
-      <div className="head head-main"><Wide as="h1" lines={[c.title]} max={11} room={80} /></div>
+      <PhotoHead photo={c.photo} at={c.at} short><Wide as="h1" lines={[c.title]} max={11} room={80} /></PhotoHead>
       <ShopNav current={handle} />
       <section className="shelf"><ul className="grid">{list.map((p, i) => <ProductCard key={p.handle} p={p} priority={i < 3} />)}</ul></section>
     </>

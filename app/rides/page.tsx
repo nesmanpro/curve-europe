@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PhotoHead } from "@/components/PhotoHead";
 import { RideList } from "@/components/RideList";
 import { Wide } from "@/components/Wide";
 import { isUpcoming, saveTheDates, STRAVA, upcoming, WAIVER, weekly } from "@/content/rides";
@@ -17,10 +18,10 @@ export default function Rides() {
   const dates = saveTheDates.filter(isUpcoming);
   return (
     <>
-      <div className="head head-soft">
+      <PhotoHead photo="DSC01673.jpg">
         <Wide as="h1" lines={["Explore them with us", "or by yourself!"]} max={9} />
         <p>It&rsquo;s no secret Malaga is a paradise for cycling. There is enough road and gravel to keep you entertained here!</p>
-      </div>
+      </PhotoHead>
       <section className="block">
         <div className="block-head">
           <Title text="Weekly rides in Malaga" />

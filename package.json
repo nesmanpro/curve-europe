@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
+    "cards": "node scripts/build-cards.mjs",
     "backdrops": "node scripts/build-backdrops.mjs",
     "social": "node scripts/build-social.mjs",
     "terrain": "node scripts/build-terrain.mjs",

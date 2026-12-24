@@ -1,0 +1,18 @@
+{
+ "belgie-v3": {
+  "first": "/img/cards/belgie-v3-1.webp"
+ },
+ "big-kev-v2": {
+  "first": "/img/cards/big-kev-v2-1.webp"
+ },
+ "gmx-v2-titanium": {
+  "first": "/img/cards/gmx-v2-titanium-1.webp"
+ },
+ "gxr4-aka-kevin": {
+  "first": "/img/cards/gxr4-aka-kevin-1.webp"
+ },
+ "ultra-titanium-bike": {
+  "first": "/img/cards/ultra-titanium-bike-1.webp",
+  "second": "/img/cards/ultra-titanium-bike-2.webp"
+ }
+}
